@@ -1,0 +1,14 @@
+{
+  "name": "tealeaf-connect",
+  "version": "1.0.0",
+  "description": "TeaLeaf Connect - Digital Marketplace for Tea Farmers & Buyers",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "concurrently \"npm --prefix backend run start\" \"npm --prefix frontend run dev\"",
+    "seed": "npm --prefix backend run seed",
+    "build": "npm --prefix frontend run build"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
